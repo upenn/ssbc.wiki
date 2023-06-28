@@ -4,7 +4,7 @@ SSBC Phenotypic Collection
 
 Administration, Demographics, and Tracking instruments can be entered by users confirmed trained by their site lead. Clinical Assessment instruments can only be entered by a certified clinical assessor.
 
-### Administration/Demographics
+### Admin/Demographics
 * ID Administration
 * Pre-entry Summary
 * Visit Status
