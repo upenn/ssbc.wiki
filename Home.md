@@ -41,6 +41,11 @@ Administration, Demographics, and Tracking instruments can be entered by users c
 
 ## Changes
 
+### 2023-07-20
+
+_Added field_
+* visit_status for missing visits
+
 ### 2022-07-01
 
 _Added instruments_
