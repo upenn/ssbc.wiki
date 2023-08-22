@@ -41,6 +41,17 @@ Administration, Demographics, and Tracking instruments can be entered by users c
 
 ## Changes
 
+### 2023-08-22
+
+_Added fields_
+* visit_date to Visit Status
+* visit_end_date to Visit Status
+* med_covid19 to Medical History
+* med_covid19_hospitalized to Medical History
+* psy_pd_any to DSM-5 Diagnosis
+* psy_pd_onset_age to DSM-5 Diagnosis
+* psy_pd_source to DSM-5 Diagnosis
+
 ### 2023-07-20
 
 _Added field_
