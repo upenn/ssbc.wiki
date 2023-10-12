@@ -41,6 +41,15 @@ Administration, Demographics, and Tracking instruments can be entered by users c
 
 ## Changes
 
+### 2023-10-12
+
+_Removed fields_
+* prelp_physical_weight
+* prelp_physical_height
+
+_Updated fields_
+* local_csf_total_protein to mg/dL
+
 ### 2023-08-22
 
 _Added fields_
