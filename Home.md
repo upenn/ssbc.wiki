@@ -41,6 +41,11 @@ Administration, Demographics, and Tracking instruments can be entered by users c
 
 ## Changes
 
+### 2023-11-06
+
+_Added instrument_
+* Medical History Update
+
 ### 2023-10-12
 
 _Removed fields_
