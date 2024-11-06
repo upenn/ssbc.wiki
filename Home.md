@@ -1,4 +1,4 @@
-SSBC Phenotypic Collection
+SSBC/PBN Phenotypic Collection
 
 ## Instruments
 
@@ -40,6 +40,11 @@ Administration, Demographics, and Tracking instruments can be entered by users c
 * UR, Unable to rate
 
 ## Changes
+
+### 2024-11-07
+
+_Added instruments_
+* PBN Changes
 
 ### 2023-11-06
 
