@@ -50,6 +50,9 @@ Administration, Demographics, and Tracking instruments can be entered by users c
 
 *PBN Changes*
 
+_Updated fields_
+* group -> added BPD option
+
 _Added instruments_
 * Young Mania Rating Scale (YMRS)
 * Quick Inventory of Depressive Symptomatology (Semi-structured Interview) (QIDS-C SSI)
