@@ -43,8 +43,22 @@ Administration, Demographics, and Tracking instruments can be entered by users c
 
 ### 2024-11-07
 
+*PBN Changes*
+
 _Added instruments_
-* PBN Changes
+* Young Mania Rating Scale (YMRS)
+* Quick Inventory of Depressive Symptomatology (Semi-structured Interview) (QIDS-C SSI)
+* Pittsburgh Sleep Quality Index (PSQI)
+* Morningness-Eveningness Questionnaire (MEQ) [BD2 Mod]
+* Adverse Childhood Experiences (ACE) [v2]
+
+_Added events_
+* Removed MRI/Neuroimaging/sample forms from six month visits
+
+### 2024-06-28
+
+_Added instruments_
+* MRI forms
 
 ### 2023-11-06
 
