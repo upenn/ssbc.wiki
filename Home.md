@@ -17,14 +17,19 @@ Administration, Demographics, and Tracking instruments can be entered by users c
 * Occupation & Education
 * General Probes
 * General Probes Hospitalization
-* SIPS 5
+* SIPS 5 _(removed/CHR only)_
 * PANSS (D1)
 * Columbia Suicide Severity Rating Scale Adult (CSSRS-A)
+* Young Mania Rating Scale (YMRS)
+* Quick Inventory of Depressive Symptomatology (Semi-structured Interview) (QIDS-C SSI)
 * Global Functioning: Social
 * Global Functioning: Role
 * Social and Occupational Functioning Assessment Scale (SOFAS)
 * DSM-5 Diagnosis
-* PNC Substance Use Questionnaire
+* PNC Substance Use Questionnaire (PNC Substance)
+* Pittsburgh Sleep Quality Index (PSQI)
+* Morningness-Eveningness Questionnaire (MEQ) [BD2 Mod]
+* Adverse Childhood Experiences (ACE) [v2]
 
 ### Tracking
 * Pre-LP Physical & Blood Test
