@@ -54,7 +54,7 @@ Administration, Demographics, and Tracking instruments can be entered by users c
 
 _Repeated instruments_
 
-Instruments set to be repeatable within a timepoint and added date of collection
+Instruments set to be repeatable within a timepoint and added date of collection:
 * Young Mania Rating Scale (YMRS)
 * Quick Inventory of Depressive Symptomatology (Semi-structured Interview) (QIDS-C SSI)
 
