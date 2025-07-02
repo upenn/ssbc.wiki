@@ -63,7 +63,7 @@ Instruments set to be repeatable within a timepoint and added date of collection
 *PBN Changes*
 
 _Updated fields_
-* group -> added BPD option
+* group -> added BD option
 
 _Added instruments_
 * Young Mania Rating Scale (YMRS)
