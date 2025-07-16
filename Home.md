@@ -46,6 +46,11 @@ Administration, Demographics, and Tracking instruments can be entered by users c
 
 ## Changes
 
+### 2025-07-17
+
+* Separated SSBC and PNC collection.
+* Updated SSBC MRI sequence labels and variables to new PBN nomenclature.
+
 ### 2025-03-19
 
 * Added Northwell Site ID
