@@ -48,10 +48,10 @@ Administration, Demographics, and Tracking instruments can be entered by users c
 
 ### 2025-08-13
 
-**Updated qualifying diagnosis variables in PBC Collection**
-* psy_pd_any -> psy_dx
-* psy_pd_onset_age -> psy_dx_onset_age
-* psy_pd_source -> psy_dx_source
+* Updated qualifying diagnosis variables in PBC Collection
+> * psy_pd_any -> psy_dx
+> * psy_pd_onset_age -> psy_dx_onset_age
+> * psy_pd_source -> psy_dx_source
 
 ### 2025-07-17
 
