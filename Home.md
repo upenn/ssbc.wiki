@@ -46,9 +46,16 @@ Administration, Demographics, and Tracking instruments can be entered by users c
 
 ## Changes
 
+### 2025-08-13
+
+**Updated qualifying diagnosis variables in PBC Collection**
+* psy_pd_any -> psy_dx
+* psy_pd_onset_age -> psy_dx_onset_age
+* psy_pd_source -> psy_dx_source
+
 ### 2025-07-17
 
-* Separated SSBC and PNC collection.
+* Separated SSBC and PNB collection.
 * Updated SSBC MRI sequence labels and variables to new PBN nomenclature.
 
 ### 2025-03-19
