@@ -13,6 +13,7 @@ Administration, Demographics, and Tracking instruments can be entered by users c
 ### Clinical Assessment
 * Medical History
 * COVID-19
+* Medications Display
 * Medications
 * Occupation & Education
 * General Probes
@@ -45,6 +46,10 @@ Administration, Demographics, and Tracking instruments can be entered by users c
 * UR, Unable to rate
 
 ## Changes
+
+### 2026-12-11
+
+* Added Medications Display instrument
 
 ### 2025-08-13
 
